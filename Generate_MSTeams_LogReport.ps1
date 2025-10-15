@@ -10,7 +10,8 @@
 # --- CONFIG ---
 $LogFolderPath = "C:\Users\Kagiso.Zama\AppData\Local\Packages\MSTeams_8wekyb3d8bbwe\LocalCache\Microsoft\MSTeams\Logs"
 $LauncherLogsPath = $LogFolderPath  # Adjust if Launcher logs are elsewhere
-$ReportOutput = "C:\Users\Kagiso.Zama\Desktop\MSTeams_Log_Verification_Report.csv"
+#$ReportOutput = "C:\Users\Kagiso.Zama\Desktop\MSTeams_Log_Verification_Report.csv"
+$ReportOutput = "C:\Users\Kagiso.Zama\OneDrive - Adcorp Group\Desktop\MSTeams_Log_Verification_Report.csv"
 
 # --- FUNCTION: Compute SHA256 for a file and capture timestamps ---
 function Get-FileHashInfo {
